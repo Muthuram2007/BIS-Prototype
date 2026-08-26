@@ -1,3 +1,4 @@
+const API_URL = "http://localhost:5000";
 (function () {
 
     const chatInner = document.getElementById("chatInner");
@@ -243,31 +244,258 @@
     // =========================================================
     // CATEGORY NAVIGATION
     // =========================================================
+document
+    .querySelectorAll(".nav li")
+    .forEach(function (li) {
 
-    document
-        .querySelectorAll(".nav li")
-        .forEach(function (li) {
+        li.addEventListener("click", function () {
 
-            li.addEventListener("click", function () {
+            document
+                .querySelectorAll(".nav li")
+                .forEach(function (item) {
+                    item.classList.remove("active");
+                });
 
-                document
-                    .querySelectorAll(".nav li")
-                    .forEach(function (item) {
+            li.classList.add("active");
 
-                        item.classList.remove("active");
+            catTag.textContent =
+                li.getAttribute("data-cat");
 
-                    });
+            if (li.getAttribute("data-cat") === "Standards") {
 
+    const panel =
+        document.getElementById("standardsPanel");
 
-                li.classList.add("active");
+    panel.style.display = "block";
 
-                catTag.textContent =
-                    li.getAttribute("data-cat");
+    panel.innerHTML = "<p>Loading BIS Standards...</p>";
 
-            });
+    fetch(`${API_URL}/api/standards`)
+        .then(function (response) {
+            return response.json();
+        })
+        .then(function (data) {
+
+            panel.innerHTML = `
+                <h2>BIS Standards</h2>
+
+                ${data.map(function (standard) {
+
+                    return `
+                        <div style="
+                            padding: 12px;
+                            margin: 8px 0;
+                            border: 1px solid #ddd;
+                            border-radius: 8px;
+                        ">
+                            <strong>${standard.name}</strong>
+                            <br>
+                            ${standard.title}
+                        </div>
+                    `;
+
+                }).join("")}
+            `;
+
+        })
+        .catch(function (error) {
+
+            console.error("Standards API error:", error);
+
+            panel.innerHTML =
+                "<p>Unable to load BIS Standards.</p>";
 
         });
+}
+if (li.getAttribute("data-cat") === "Certification") {
 
+    const panel =
+        document.getElementById("standardsPanel");
+
+    panel.style.display = "block";
+
+    panel.innerHTML = "<p>Loading BIS Certifications...</p>";
+
+    fetch(`${API_URL}/api/certifications`)
+        .then(function (response) {
+            return response.json();
+        })
+        .then(function (data) {
+
+            panel.innerHTML = `
+                <h2>BIS Certifications</h2>
+
+                ${data.map(function (certification) {
+
+                    return `
+                        <div style="
+                            padding: 12px;
+                            margin: 8px 0;
+                            border: 1px solid #ddd;
+                            border-radius: 8px;
+                        ">
+                            <strong>${certification.name}</strong>
+                            <br>
+                            ${certification.description}
+                        </div>
+                    `;
+
+                }).join("")}
+            `;
+
+        })
+        .catch(function (error) {
+
+            console.error("Certification API error:", error);
+
+            panel.innerHTML =
+                "<p>Unable to load BIS Certifications.</p>";
+
+        });
+}
+if (li.getAttribute("data-cat") === "Hallmarking") {
+
+    const panel =
+        document.getElementById("standardsPanel");
+
+    panel.style.display = "block";
+
+    panel.innerHTML = "<p>Loading Hallmarking information...</p>";
+
+    fetch(`${API_URL}/api/hallmarking`)
+        .then(function (response) {
+            return response.json();
+        })
+        .then(function (data) {
+
+            panel.innerHTML = `
+                <h2>BIS Hallmarking</h2>
+
+                ${data.map(function (item) {
+
+                    return `
+                        <div style="
+                            padding: 12px;
+                            margin: 8px 0;
+                            border: 1px solid #ddd;
+                            border-radius: 8px;
+                        ">
+                            <strong>${item.name}</strong>
+                            <br>
+                            ${item.description}
+                        </div>
+                    `;
+
+                }).join("")}
+            `;
+
+        })
+        .catch(function (error) {
+
+            console.error("Hallmarking API error:", error);
+
+            panel.innerHTML =
+                "<p>Unable to load Hallmarking information.</p>";
+
+        });
+}
+if (li.getAttribute("data-cat") === "Testing") {
+
+    const panel =
+        document.getElementById("standardsPanel");
+
+    panel.style.display = "block";
+
+    panel.innerHTML = "<p>Loading testing requirements...</p>";
+
+    fetch(`${API_URL}/api/testing-requirements`)
+        .then(function (response) {
+            return response.json();
+        })
+        .then(function (data) {
+
+            panel.innerHTML = `
+                <h2>BIS Testing Requirements</h2>
+
+                ${data.map(function (item) {
+
+                    return `
+                        <div style="
+                            padding: 12px;
+                            margin: 8px 0;
+                            border: 1px solid #ddd;
+                            border-radius: 8px;
+                        ">
+                            <strong>${item.product}</strong>
+                            <br>
+                            ${item.requirement}
+                        </div>
+                    `;
+
+                }).join("")}
+            `;
+
+        })
+        .catch(function (error) {
+
+            console.error("Testing API error:", error);
+
+            panel.innerHTML =
+                "<p>Unable to load testing requirements.</p>";
+
+        });
+}
+if (li.getAttribute("data-cat") === "Laboratories") {
+
+    const panel =
+        document.getElementById("standardsPanel");
+
+    panel.style.display = "block";
+
+    panel.innerHTML = "<p>Loading laboratories...</p>";
+
+    fetch(`${API_URL}/api/laboratories`)
+        .then(function (response) {
+            return response.json();
+        })
+        .then(function (data) {
+
+            panel.innerHTML = `
+                <h2>BIS Laboratories</h2>
+
+                ${data.map(function (lab) {
+
+                    return `
+                        <div style="
+                            padding: 12px;
+                            margin: 8px 0;
+                            border: 1px solid #ddd;
+                            border-radius: 8px;
+                        ">
+                            <strong>${lab.name}</strong>
+                            <br>
+                            Location: ${lab.location}
+                            <br>
+                            Services: ${lab.services}
+                        </div>
+                    `;
+
+                }).join("")}
+            `;
+
+        })
+        .catch(function (error) {
+
+            console.error("Laboratories API error:", error);
+
+            panel.innerHTML =
+                "<p>Unable to load laboratories.</p>";
+
+        });
+}
+        });
+
+    });
 
     // =========================================================
     // DEMO KNOWLEDGE BASE
@@ -725,19 +953,44 @@
 
         input.style.height = "auto";
 
+addTyping();
 
-        addTyping();
+fetch(`${API_URL}/api/questions`, {
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+        question: text
+    })
+})
+.then(function (response) {
+    return response.json();
+})
+.then(function (data) {
 
+    removeTyping();
 
-        setTimeout(function () {
+    addAiMessage({
+        html: `<strong>${data.answer}</strong>`,
+        stamps: [
+            {
+                std: data.source,
+                meta: "Backend API response"
+            }
+        ]
+    });
 
-            removeTyping();
+})
+.catch(function (error) {
 
-            addAiMessage(
-                findAnswer(text)
-            );
+    removeTyping();
 
-        }, 850 + Math.random() * 400);
+    console.error("Backend error:", error);
+
+    addAiMessage(null);
+
+});
 
     }
 
