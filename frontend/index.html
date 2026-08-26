@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manakai — BIS Knowledge Assistant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="shell">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="hex">M</div>
+
+            <div class="brand-name">
+                Manakai
+            </div>
+
+        </div>
+
+        <p class="brand-sub" data-i18n="tagline">
+            Source-backed BIS answers
+        </p>
+
+
+        <div class="nav-label" data-i18n="nav-label">
+            Knowledge base
+        </div>
+
+        <ul class="nav">
+
+            <li class="active" data-cat="Standards">
+                <span class="dot"></span>
+                <span data-i18n="nav-standards">Standards</span>
+            </li>
+
+            <li data-cat="Certification">
+                <span class="dot"></span>
+                <span data-i18n="nav-cert">Certification</span>
+            </li>
+
+            <li data-cat="Hallmarking">
+                <span class="dot"></span>
+                <span data-i18n="nav-hallmark">Hallmarking</span>
+            </li>
+
+            <li data-cat="Testing">
+                <span class="dot"></span>
+                <span data-i18n="nav-testing">Testing requirements</span>
+            </li>
+
+            <li data-cat="Laboratories">
+                <span class="dot"></span>
+                <span data-i18n="nav-labs">Laboratories</span>
+            </li>
+
+        </ul>
+
+
+        <div class="sidebar-spacer"></div>
+
+
+        <div class="nav-label" data-i18n="nav-recent">
+            Recent
+        </div>
+
+        <div class="history" id="history">
+
+            <div class="history-item">
+                Pressure cooker standard
+            </div>
+
+            <div class="history-item">
+                BIS certification steps
+            </div>
+
+            <div class="history-item">
+                Gold hallmark meaning
+            </div>
+
+        </div>
+
+
+        <div class="lang-block">
+
+            <div class="lang-title" data-i18n="lang-title">
+                Language
+            </div>
+
+            <div class="lang-pills">
+
+                <button class="lang-pill active" data-lang="en">
+                    EN
+                </button>
+
+                <button class="lang-pill" data-lang="hi">
+                    हिं
+                </button>
+
+                <button class="lang-pill" data-lang="ta">
+                    த
+                </button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main">
+
+        <div class="topbar">
+
+            <div class="topbar-title">
+
+                <span data-i18n="top-title">
+                    Manakai — BIS Knowledge Assistant
+                </span>
+
+                <span class="cat-tag" id="cat-tag">
+                    Standards
+                </span>
+
+            </div>
+
+
+            <div class="grounded-badge" data-i18n="grounded">
+                Answers grounded in cited BIS documents
+            </div>
+
+        </div>
+
+
+        <div class="chat-scroll" id="chatScroll">
+
+            <div class="chat-inner" id="chatInner">
+
+                <div class="hero" id="hero">
+
+                    <div class="hero-eyebrow" data-i18n="hero-eyebrow">
+                        BUREAU OF INDIAN STANDARDS · MANAKAI AI ASSISTANT
+                    </div>
+
+
+                    <h1 data-i18n="hero-h1">
+                        Ask a question. Get the clause it came from.
+                    </h1>
+
+
+                    <p data-i18n="hero-p">
+                        Manakai searches authorized BIS documents and answers
+                        only from the information it finds — with the exact
+                        document, page and clause attached.
+                    </p>
+
+
+                    <div class="chips" id="chips">
+
+                        <div
+                            class="chip"
+                            data-q="I manufacture pressure cookers. Which BIS standard applies?"
+                            data-i18n="chip1">
+                            Which standard applies to pressure cookers?
+                        </div>
+
+
+                        <div
+                            class="chip"
+                            data-q="How do I get BIS certification?"
+                            data-i18n="chip2">
+                            How do I get BIS certification?
+                        </div>
+
+
+                        <div
+                            class="chip"
+                            data-q="What does the hallmark on gold jewellery mean?"
+                            data-i18n="chip3">
+                            What does gold hallmarking mean?
+                        </div>
+
+
+                        <div
+                            class="chip"
+                            data-q="Where can I test electrical products in Chennai?"
+                            data-i18n="chip4">
+                            Find a lab in Chennai
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COMPOSER -->
+
+        <div class="composer">
+
+            <div class="composer-inner">
+
+                <textarea
+                    id="input"
+                    rows="1"
+                    placeholder="Ask about a standard, certification or clause…"
+                    data-i18n-ph="placeholder">
+                </textarea>
+
+
+                <button
+                    class="composer-btn mic-btn"
+                    title="Voice input (demo)">
+
+                    <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2">
+
+                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                        <line x1="12" y1="19" x2="12" y2="23"/>
+
+                    </svg>
+
+                </button>
+
+
+                <button
+                    class="composer-btn send-btn"
+                    id="sendBtn"
+                    title="Send">
+
+                    <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2">
+
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+
+            <div class="composer-foot" data-i18n="foot">
+                Manakai prototype interface · answers are illustrative,
+                not official BIS guidance
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
