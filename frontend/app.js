@@ -998,6 +998,12 @@ fetch(`${API_URL}?question=${encodeURIComponent(text)}`)
         .replace(/\*/g, "")
         .replace(/\n/g, "<br>")
 
+   const match = {
+
+    html: data.answer
+        .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+        .replace(/\*/g, "")
+
 };
 
 const answerNotFound =

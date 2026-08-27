@@ -1,6 +1,9 @@
 const express = require("express");
 const cors = require("cors");
+<<<<<<< HEAD
 const path = require("path");
+=======
+>>>>>>> 9f4c253 (Complete BIS prototype final polish)
 require("dotenv").config();
 const Groq = require("groq-sdk");
 
@@ -127,6 +130,7 @@ app.post("/api/questions", async (req, res) => {
         let db;
 
         try {
+<<<<<<< HEAD
             const dbPath = path.resolve(
     __dirname,
     "..",
@@ -137,6 +141,9 @@ app.post("/api/questions", async (req, res) => {
 console.log("Database path:", dbPath);
 
 db = new Database(dbPath);
+=======
+            db = new Database("../database/bis.db");
+>>>>>>> 9f4c253 (Complete BIS prototype final polish)
 
             const searchTerms = [
                 ...keywords,
@@ -205,6 +212,7 @@ IMPORTANT:
 - Do NOT use LaTeX formatting such as $, \\text{}, \\circ, or similar commands.
 - Use plain, readable text.
 - Preserve important values, units, standard numbers, clause numbers, and page information.
+<<<<<<< HEAD
 - Format the answer clearly.
 - When the answer contains steps, requirements, conditions, or multiple points, ALWAYS use numbered points in this exact format:
 1. First point
@@ -213,6 +221,10 @@ IMPORTANT:
 - Put each numbered point on a new line.
 - Do not combine multiple steps into one paragraph.
 - For simple answers with only one fact, give a short direct answer instead.- Do not invent information that is not present in the provided context.
+=======
+- If listing requirements, use simple numbered points.
+- Do not invent information that is not present in the provided context.
+>>>>>>> 9f4c253 (Complete BIS prototype final polish)
 
 If the answer is not available in the context, say exactly:
 "I couldn't find this information in the available BIS documents."
