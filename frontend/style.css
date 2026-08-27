@@ -307,6 +307,41 @@
   .stamp-text{ font-family:var(--mono); font-size:11.5px; line-height:1.45; }
   .stamp-text .std{ font-weight:600; color:var(--ink); }
   .stamp-text .meta{ color:var(--muted); }
+  /* ---------- official BIS source ---------- */
+
+.official-source{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:8px;
+  margin-top:2px;
+}
+
+.proof-text{
+  font-family:var(--mono);
+  font-size:11.5px;
+  color:var(--muted);
+}
+
+.official-source-btn{
+  display:inline-flex;
+  align-items:center;
+  padding:9px 13px;
+  background:var(--navy);
+  color:#f2d8b4;
+  text-decoration:none;
+  font-size:12.5px;
+  font-weight:600;
+  border-radius:3px;
+  border:1px solid var(--navy);
+  transition:all .15s ease;
+}
+
+.official-source-btn:hover{
+  background:var(--navy-deep);
+  border-color:var(--navy-deep);
+  transform:translateY(-1px);
+}
  
   .not-found{
     display:flex; align-items:center; gap:8px;

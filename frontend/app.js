@@ -873,20 +873,45 @@ if (li.getAttribute("data-cat") === "Laboratories") {
 
         } else if (match) {
 
-            bodyHtml += `
+    bodyHtml += `
 
-                <div class="not-found">
-                    General knowledge · no specific clause citation
-                </div>
+        <div class="not-found">
+            Not found in available BIS documents
+        </div>
 
-            `;
+    `;
 
-        } else {
+}else {
 
             bodyHtml += `
 
                 <div class="not-found">
                     Not found in knowledge base — no answer invented
+                </div>
+
+            `;
+
+        }     
+           // Show official BIS source button
+        if (match && match.officialSource) {
+
+            bodyHtml += `
+
+                <div class="official-source">
+
+                    <div class="proof-text">
+                        Need more proof?
+                    </div>
+
+                    <a
+                        href="${match.officialSource}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="official-source-btn"
+                    >
+                        View Official BIS Source ↗
+                    </a>
+
                 </div>
 
             `;
@@ -971,16 +996,44 @@ fetch(`${API_URL}/api/questions`, {
 
     removeTyping();
 
-    addAiMessage({
-        html: `<strong>${data.answer}</strong>`,
-        stamps: [
-            {
-                std: data.source,
-                meta: "Backend API response"
-            }
-        ]
-    });
+   const match = {
 
+    html: data.answer
+        .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+        .replace(/\*/g, "")
+
+};
+
+const answerNotFound =
+    data.answer ===
+    "I couldn't find this information in the available BIS documents.";
+
+// Only add source information for a real BIS answer
+if (
+    data.sources &&
+    data.sources.length > 0 &&
+    !answerNotFound
+) {
+
+    match.stamps = [
+        {
+            std: data.sources[0].standard_number,
+
+            meta: `${data.sources[0].title} · Page ${data.sources[0].page_number}`
+        }
+    ];
+
+    // Add official source only for IS 1867 : 2023
+    if (data.sources[0].standard_number === "IS 1867 : 2023") {
+
+        match.officialSource =
+            "https://standards.bis.gov.in/website/published-standards/department-wise";
+
+    }
+
+}
+
+addAiMessage(match);
 })
 .catch(function (error) {
 

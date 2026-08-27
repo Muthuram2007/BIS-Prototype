@@ -1,0 +1,710 @@
+PAGE: 1
+IS 1867 : 2023 
+                               
+गमर् पानी क� रबड़ क� बोतलें — िविशि� 
+( दूसरा  पुनरी�ण ) 
+Rubber Hot Water Bottles —  
+Specification  
+ ( Second Revision ) 
+I
+CS 83.060 
+
+ BIS 2023 
+भारतीय मानक ब्यूरो 
+BUREAU OF INDIAN STANDARDS 
+मानक भवन, 9 बहादुर शाह ज़फर मागर्, नई िदल्ली - 110002 
+MANAK BHAVAN, 9 BAHADUR SHAH ZAFAR MARG 
+NEW DELHI - 110002 
+www.bis.gov.in     www.standardsbis.in 
+A
+ugust 2023     Price Group 5 
+भारतीय मानक 
+Indian Standard 
+ 
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 2
+R
+ubber and Rubber Products Sectional Committee, PCD 13 
+F
+OREWORD 
+T
+his Indian Standard (Second Revision) was adopted by the Bureau of Indian Standards, after the draft finalized 
+by the Rubber and Rubber Products Sectional Committee had been approved by the Petroleum, Coal and Related 
+Products Division Council. 
+T
+his standard was first published in 1961 and subsequently revised in 1975. In the first revision, requirements of 
+plastic stopper, water immersion test and sampling procedure were modified and requirement of rubber washer 
+was incorporated. 
+T
+he second  revision has been brought out to keep pace with the latest technological developments and 
+international practices. In this revision, the following major changes have been made: 
+i) Cross referred standards updated in 2;
+ii) Immersion time specified in 4.3.2;
+iii) Instruction for use incorporated in 5.3; and
+iv) Amendment No. 1 and 2 to the previous version incorporated.
+I
+n the preparation of this standard, considerable
+--- END CHUNK ---
+
+PAGE: 2
+assistance has been derived from BS 1970  : 2012 ‘Hot water 
+bottles manufactured from rubber and PVC — Specification’. 
+T
+his standard contains 3.1.2, 4.1.2 and 5.1 which call for agreement between the purchaser and the supplier. 
+T
+he composition of the Committee responsible for formulation of this standard is given in Annex F. 
+F
+or the purpose of deciding whether a particular requirement of this standard is complied with, the final value, 
+observed or calculated, expressing the result of a test or analysis, shall be rounded off in accordance with 
+IS 2 : 2022 ‘Rules for rounding off numerical values (second revision)’. The number of significant places retained 
+in the rounded off value should be the same as that of the specified value in this standard. 
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 3
+Indian Standard 
+RUBBER HOT WATER BOTTLES —  SPECIFICATION 
+( Second Revision ) 
+1  SCO
+PE 
+Thi
+s standard prescribes the requirements and 
+methods of sampling and test for rubber hot     water 
+bottles without fabric insertion. 
+2 REFER
+ENCES 
+The 
+standards given below contain provisions 
+which, through reference in this text, constitute 
+provisions of this standard. At the time of 
+publication, the editions indicated were valid. All 
+standards are subject to revision and parties to 
+agreement based on standard are encouraged  to 
+investigate the possibility of applying the most 
+recent edition of these standards: 
+3 SIZE AND CAPACITY 
+3.1 Si
+ze 
+3.1.1 The rubber hot water bottles shall be of the 
+following nominal sizes, with a tolerance of   
+± 10 mm.  
+a) Height 250 mm × width 190 mm; and
+b) Height 300 mm × width 200 mm.
+3.1.2 Other sizes may also be manufactured as 
+agreed to between the purchaser and supplier. 
+3.2 Ca
+pacity 
+3.2
+.1 When determined according to the method 
+presc
+--- END CHUNK ---
+
+PAGE: 3
+ribed in Annex A, the capacity of rubber hot 
+water bottles shall be not less than 1.5 litres in 
+case of size 250 mm × 190 mm and 2 litres in case 
+of size 300 mm × 200 mm.  
+3.2
+.2 In case of  other sizes ( see 3.1.2), the 
+capacity of rubber hot water bottle shall be 
+declared by the manufacturer. 
+4 REQU
+IREMENTS  
+4.1 Ra
+w Material, Construction and 
+Workmanship 
+4.1
+.1 The raw materials and the construction shall be 
+such as to ensure satisfactory performance of the 
+rubber hot water bottles under normal conditions of 
+use. The workmanship shall be good throughout and 
+the rubber hot water bottles shall be free from 
+porosity and from flaws causing local reductions in 
+the thickness or strength of the vulcanized rubber 
+below that specified in this standard. 
+4.1.2 The rubber hot water bottles shall have a 
+smooth or patterned surface as agreed between the 
+purchaser and the supplier . Every bottle shall be 
+accompanied with a spare rubber washer. The 
+rubber washer shall be of g
+--- END CHUNK ---
+
+PAGE: 3
+ood quality and have 
+hardness between 55 and 70 IRHD. It shall not show 
+change in hardness of more than 5 IRHD nor any 
+other apparent deterioration on ageing at 
+100 ºC ± 1 ºC  for 72 h in air oven in accordance with 
+IS 3400 (Part 4). 
+4.1
+.3 The stopper shall provide a water- tight seal 
+and metal parts, if any, shall be made from a 
+corrosion-resisting material or have a corrosion -
+resisting finish. The stopper shall also withstand the 
+test stipulated in Annex B. 
+4.2 T
+hickness  
+The
+ rubber hot water bottle at no point shall have a 
+wall thickness of less than 1.2 mm, when measured 
+by thickness gauge. 
+4.2
+.1 The edges and neck shall be strengthened by 
+increasing the thickness of rubber. 
+4.3 L
+eakage Test  
+4.3.1 The rubber hot water bottle shall not show any 
+leakage when tested  according to th e method 
+prescribed in Annex C. 
+IS No. Title 
+IS 3400 Methods of test for  
+vulcanized rubber:  
+(Part 1) : 2021  
+/ISO 37 : 2017 
+Part 1 Tensile stress — Strain 
+Properties ( f
+--- END CHUNK ---
+
+PAGE: 3
+ourth revision) 
+(Part 4) : 2012 
+/ISO 188 : 2011 
+Part 4 Accelerated ageing and 
+heat resistance ( third 
+revision) 
+(Part 13) : 2021 
+/ISO 2285 : 2013 
+Part 13 Tension set (second 
+revision) 
+IS 1867 : 2023
+1
+4.3.2 The rubber hot water bottle, when inflated 
+with air to a pressure of 10 kN/m2 and immersed in 
+water for a minimum time of 5 s, shall show no 
+sign of leakage. 
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 4
+4.4 Tensi
+le Strength and Elongation at Break 
+4.4.1 
+Before Ageing 
+When t
+ested according to the method prescribed in 
+IS 3400 (Part 1), the vulcanized rubber shall have a 
+tensile strength of not less than 
+14 MN/m2 (≈ 140 kgf/cm2) and elongation at break 
+of not less than 500 percent. 
+4.4.2  Aft
+er Ageing 
+The rub
+ber component of the hot water bottle, when 
+aged in an air oven at a temperature of 100 ºC ± 1 ºC 
+for 72 h, in accordance with the method prescribed 
+in IS 3400 (Part 4), shall not become tacky or show 
+any cracks on the surface, the tensile strength and 
+elongation at break of aged test pieces of  rubber 
+shall not vary by more than + 10
+− 30 percent and + 10
+− 35 
+percent respectively of the corresponding values of 
+the unaged test pieces, when tested according to the 
+method prescribed in IS 3400 (Part 1). 
+4.4.3 After Immersion 
+Af
+ter continuous immersion of the test pieces in 
+wat
+er at a temperature of 90 ºC ± 1 º C for 72 h, the 
+t
+ensile strength and elongatio
+--- END CHUNK ---
+
+PAGE: 4
+n at break shall not be 
+less than 75 percent and 80 percent, respectively of 
+the original value. 
+4.4.3.1 The dimensions of the test pieces shall be 
+taken before immersion in water. After termination 
+of
+ the immersion period, the test pieces shall be 
+st
+ored in water at room temperature for a period of 
+16 h to 24 h before testing. All free s urface moisture 
+shall be removed by a suitable absorbent from the 
+test pieces before testing. 
+4.5 Tensio n Set 
+The tension 
+set of the vulcanized rubber, when 
+determined by the method prescribed in 
+IS 3400 (Part 13), shall not exceed 15 percent. The 
+test piece shall be stretched to 100 percent 
+elongation at room temperature. 
+5 PACKING AND MARKING 
+5.1 Packing 
+The rubber hot water bottle and spare rubber 
+washershall be packe d as a greed to between the  
+purchaser and the supplier.
+5.2 Marking 
+Each rubber hot water bottle shall be permanently 
+marked with: 
+a) Size an
+d capacity;
+b) Month and year of manufacture;
+c) Batch number/lo
+--- END CHUNK ---
+
+PAGE: 4
+t number; and
+d) Manufacturer's name or trade-mark, if any.
+5.3 The fo
+llowing additional instructions for use 
+shall be provided: 
+a) An adequate cover should be used, in case of
+prolonged contact with skin;
+b) Rubber hot water bottle should not be used
+as cushion;
+c) Prevent contact with oil or grease;
+d) Drain the water when not in use;
+e) Do not place anything on the bottle during
+the storage; and
+f) Retain these in structions for future
+references.
+5.4 Warn
+ing 
+The fol
+lowing ‘WARNING’ shall be provided in the 
+form given below: 
+HOT WATER BO
+TTLES CAN CAUSE 
+BURNS, AVOID PROLONGED DIRECT 
+CONTACT WITH THE SKIN. 
+5.5 Rub
+ber articles deteriorate with time in use and 
+in storage. To reduce this natural deterioration,  the 
+recommendation for proper use and storage of 
+rubber hot water bottles given at  Annex D may be 
+provided with rubber hot water bottle. 
+5.6 BIS Cer
+tification Marking 
+Each ru
+bber hot bottle conforming to the 
+requirements of this standard may be certified as
+--- END CHUNK ---
+
+PAGE: 4
+per 
+the conformity assessment schemes under the 
+provisions of the Bureau of Indian Standards Act , 
+2016 and the Rules and Regulations framed 
+thereunder, and the products may be marked with 
+the Standard Mark. 
+6 SAMPL
+ING 
+Repres
+entative samples shall be drawn and 
+conformity of the material to the requirements of the 
+specification shall be determined according to the 
+procedure given in Annex E. 
+IS 1867 : 2023
+2
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 5
+A
+NNEX A 
+(Clause 3.2) 
+DETERMINATION OF CAPACITY 
+A-1 PROCEDURE
+Fill the rubber hot water bottle with water at room 
+temperature up to the top of the closure or neck plug, 
+and keep it suspended in a vertical position. At the 
+end of the five minutes make up the water, if 
+necessary, and then measure the total volume of 
+water as the capacity of the bottle. 
+A
+NNEX B 
+(Clause 4.1.3) 
+TEST FOR STOPPER  
+B-1 PROCEDURE
+Keep the plastics stopper immersed in boiling water 
+for 2 h using sinker, if necessary. Remove the 
+stopper from water and allow it to cool in air at room 
+temperature. The stopper shall not show any signs of 
+deterioration, distortion or other defects when 
+examined after the above treatment.  It shall also 
+give satisfactory leak-proof closure when tested as 
+given in Annex C.  
+A
+NNEX C 
+(Clause 4.3.1 and B-1) 
+LEAKAGE TEST 
+C-1 PROCEDURE
+C-1.1 Fill the rubber hot water bottle completely
+with hot water having temperature of 80 ºC to 90 ºC
+a
+nd screw the stopper in posi
+--- END CHUNK ---
+
+PAGE: 5
+tion. Suspend the bottle
+by means of the eyelet at the bottom and allow it to
+remain in that position for one hour. There shall be
+no leakage from any part of the bottle.
+C-1.2 Fill the rubber hot water bottle completely
+with water maintained at 80  ºC to 90 ºC and screw
+the stopper in position. Allow the bottle to lie
+horizontally on a flat surface and subject it to a load
+of 20 kg evenly distributed over the surface of the
+bottle for half an hour.  There shall be no sign of
+leakage or other damage.
+IS 1867 : 2023
+3
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 6
+ANN
+EX D 
+(Clause 5.5) 
+RECOMMENDATIONS  FOR STORAGE  AND USE OF RUBBER  HOT WATER BOTTLES  
+D-1 STORAGE
+The bottles should be stored in a dry and cool place, 
+packed loosely in boxes or containers to protect 
+them from the action of light and from being crushed 
+away, from hot pipes, radiators, electrical equipment 
+liable to spark, ultra -violet light, oil and grease. 
+Establish withdrawal from old stock first. 
+D-2 USE
+D-2.1 To put into use, fill the bottle with hot, but not 
+boiling  water  to    not   more   than   two-third  
+of  its capacity by holding it by the neck which 
+should be kept upright and lowering it on to a flat 
+surface until water appears at the opening. Screw 
+the stopper tightly. Do not allow the bottle to come 
+into contact with any hot surfaces, oil or grease. 
+D-2.2 When not in use, drain completely and store
+as recommended. When cleaning the surface of the
+bottle, use soap and water; if synthetic detergents are 
+used, care shall be taken in their selection a
+--- END CHUNK ---
+
+PAGE: 6
+s  some
+are harmful to rubber.
+AN
+NEX E 
+(Clause  6) 
+SAMPLING PLAN FOR RUBBER HOT WATER BOTTLES 
+E-1 LO
+T
+E-1.1  A
+ll rubber hot water bottles of the same size
+and capacity and produced under similar conditions
+of manufacture shall be grouped together to
+constitute a lot.
+E- 1.2 T
+ests for the determination of the conformity
+of a lot to the requirements of the specification shall
+be carried out for each lot separately. For this
+purpose, a number of hot water bottles shall be
+selected from the lot. This number depends on the
+size of the lot and shall be as given in Table 1.
+E-1.3 T
+he hot water bottles shall be selected at
+random in accordance with col (1) and (2) of Table
+1. In order to ensure the randomness of selection,
+random sampling procedures given in IS 4905
+‘Random sampling and randomization procedures
+(first revision)’ may be followed.
+E-2 NUMB
+ER OF TESTS  AND CRITERIA
+FOR CONFORMITY
+E-2.
+1 All the hot water bottles selected according to
+E-1.2 and E-1.3 shall be examined for
+--- END CHUNK ---
+
+PAGE: 6
+raw material,
+construction and workmanship (4.1). A bottle
+failing in one or more of these requirements shall  be
+considered as defective. The lot shall be considered 
+to h ave satisfied these requirements if number of 
+defective bottles found in the sample is less than or 
+equal to the corresponding permissible number 
+given in col (4) of Table 1. 
+E-2.
+2 The lot having been found satisfactory
+according to E-2.1 shall be examined for size ( 3.1)
+and capacity (3.2). For this purpose, the sample size
+and permissible number of defectives shall be as
+given in col (5) and (6) of Table 1.
+E-2.3 I
+f the lot is found to be satisfactory according
+to E-2.2, it shall be tested for leak-proofness (4.3) of
+bottles. For this purpose, the sample size and
+permissible number of defectives shall be as given
+in col (7) and (8) of Table 1.
+E-2.4 The lot found satisfactory according to E- 2.3
+shall be finally tested for thickness ( 4.2), tensile
+strength and elongation at break (4.4) and tension set 
+(4.
+--- END CHUNK ---
+
+PAGE: 6
+5). The number of bottles to be tested for this
+purpose is given in col (9) of Table 1. A sample
+bottle failing in any of these requirements shall be
+considered as defective. The lot shall be considered
+to have met these requirements, if none of the bottles
+tested in the sample is found to be defective for each
+of these requirements.
+IS 1867 : 2023
+4
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 7
+Table 1 Scale of Sampling  
+(Clause E-1 and  E- 2) 
+Sl No. No. of Hot 
+Water  Bottles in 
+the Lot 
+No. of 
+Bottles to be 
+Selected in 
+Respect of 
+4.1  
+Permissible  
+No. of 
+Defectives in 
+Respect of 
+4.1  
+No. of 
+Bottles to be 
+Selected in 
+Respect of 
+3.1 and 3.2  
+Permissible  
+No.  of 
+Defectives in 
+Respect of 3.1  
+and 3.2  
+No. of 
+Bottles to 
+be Tested 
+for 4.3 
+Permissible  
+No. of 
+Defectives 
+for 4.3 
+No. of Bottles to 
+be Tested for 
+4.2, 4.4 and 4.5 
+(1) (2) (3) (4) (5) (6) (7) (8) (9) 
+i) Up to 5 All 0 1 0 2 0 1 
+ii) 6 to 15 5 0 1 0 3 0 1 
+iii) 16 to 25 8 0 2 0 5 0 1 
+iv) 26 to 50 13 0 2 0 8 0 2 
+v) 51 to 100 20 1 3 0 13 0 2 
+vi) 101 to 300 32 2 5 0 20 0 2 
+vii) 301 to 1 000 50 3 8 0 32 0 3 
+viii) 1 001 to 5 000 80 5 13 0 50 0 5 
+ix) 5 001 to 10 000 125 7 20 1 80 1 8 
+x) 10 001 and above 200 10 20 1 125 2 8 
+IS 1867 : 2023
+5
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 8
+ANNEX F 
+(Foreword)
+ 
+COMMITTEE COMPOSITION 
+Rubber and Rubber Products Sectional Committee, PCD 13 
+Organization Representative(s) 
+Rubber Research Institute of India, Rubber Board, 
+Kottayam 
+DR SIBY VARGHESE (Chairperson) 
+All India Rubber Industries Association, Mumbai SHRI SRIKANTH KRISHNAMURTHY 
+SHRI CHINMOY RAY (Alternate) 
+DR S. V. GOVINDRAJU 
+SHRI SATISH ABRAHAM
+Automotive Tyres Manufacturers Association (ATMA), 
+New Delhi 
+SHRI RAJIV BUDHRAJA 
+SHRI NITEESH K. SHUKLA (Alternate) 
+Block Rubber Processors Association of India, Mumbai SHRI RAJIV THARIAN 
+SHRI RONNY JOSEPH (Alternate) 
+Directorate General of Quality Assurance (DGQA), 
+Ministry of Defence, New Delhi 
+SHRI S. K. SAXENA 
+SHRI V. K. CHHABRA (Alternate) 
+Dow Corning India Pvt Ltd, Mumbai SHRI SUBHRANSHU GUPTA 
+Flame Retardants Association of India, Gurugram SHRI P.V. MURALI MOHAN 
+GRP Limited, Mumbai SHRI KALYAN DAS 
+SHRI K. M. RAVI (Alternate) 
+HASETRI, Mysuru DR SAIKAT DAS GUPTA 
+Indian Oil Corporation R&D Centre, Fa
+--- END CHUNK ---
+
+PAGE: 8
+ridabad DR DEEPAK SAXENA 
+DR PANKAJ BHATNAGAR (Alternate) 
+Indian Rubber Manufacturers Research Association 
+(IMRA), Mumbai 
+DR K. RAJKUMAR
+DR BHARAT KAPGATE (Alternate) 
+Indian Synthetic Rubber Private Limited (ISRPL) , 
+Noida 
+SHRI LALIT KUMAR SHARMA 
+SHRI BHANU PRATAP SINGH (Alternate I) 
+SHRI TUHIN KANTI DAS (Alternate II) 
+SHRI PRAVEEN MATHEW
+IS 1867 : 2023
+6
+Apcotex Industries Limited, Taloja 
+Association of Latex Producers of India, Kottayam 
+Association of Planters of Kerala, Thiruvananthapuram SHRI PHILIP C. JACOB
+LANXESS India Private Limited, Kolkata SHRI ARINDAM GHOSH
+KA Prevulacanized, Nagarcoil 
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 9
+Organization Representative(s) 
+SHRI G. SHYJU 
+DR P. INDUMATHI (Alternate) 
+Newage Fire Protection Industries Pvt Ltd, New Delhi SHRI BHARAT J. SHAH 
+SHRI JAYANT SINHA (Alternate) 
+Rado Industries Limited,  Faridabad SHRI KAILASH GUPTA 
+Reliance Industries Ltd, Vadodara DR ABHIJIT ADHIKARY
+SHRI SHAMBHU LAL AGARWAL (Alternate) 
+Research, Designs & Standards Organization (RDSO), 
+Lucknow 
+SHRI P. K. BALA 
+SHRI MANOJ MINZ (Alternate) 
+Shri Sati Rubber Industries, Jaipur SHRI VIJAY KUMAR AGARWAL 
+SHRI SUDHIR AGARWAL (Alternate) 
+Voluntary Organization in Interest of Consumer 
+Education (VOICE), New Delhi 
+SHRI M. A. U. KHAN 
+SHRI H. WADHWA (Alternate) 
+In Personal Capacity ( A-302-303, Casa Central, 
+Sarabhai Compound, Genda Circle, Vadiwadi 
+Vadodara - 390007) 
+DR ARUP K. CHANDRA 
+In Personal Capacity (3A, Regent Place, 20 Habibullah 
+Road, T. Nagar, Chennai - 600017) 
+DR RANJIT K. MATTHAN 
+In Personal Capacity (House No. 8, Ruby Nagar, 
+Manganam PO., Kottayam - 686018) 
+DR SUNNY SEBASTIA
+--- END CHUNK ---
+
+PAGE: 9
+N 
+BIS Directorate General SHRIMATI MEENAL PASSI, SCIENTIST ‘F’/                   
+SENIOR DIRECTOR AND HEAD (PETROLEUM, COAL 
+AND RELATED PRODUCTS DEPARTMENT) 
+[REPRESENTING DIRECTOR GENERAL (Ex-officio)] 
+Member Secretary 
+SHRIMATI NISHA BURA 
+SCIENTIST ‘D’/JOINT DIRECTOR 
+(PETROLEUM, COAL AND RELATED PRODUCTS), BIS 
+IS 1867 : 2023
+7
+United Planters Association of Southern India , SHRI SANTOSH KUMAR 
+Coimbatore 
+MRF Limited, Chennai 
+LPG Equipment Research Centre, Bengaluru SHRI SANTOSH K. GUPTA 
+SHRI ASHISH KUMAR BERA (Alternate)
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 10
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 11
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
+
+PAGE: 12
+
+Bureau of Indian Standards 
+BIS is a statutory institution established under the Bureau of Indian Standards Act, 2016 to promote harmonious 
+development of  the  activities  of  standardization,  marking and  quality  certification of  goods and attending to 
+connected matters in the country. 
+Copyright 
+BIS has the copyright of all its publications. No part of these publications may be reproduced in any form without 
+the prior permission in writing of BIS. This does not preclude the free use, in the course of implementing the 
+standard, of  necessary details,  such  as symbols  and sizes,  type  or grade  designations.  Enquiries  relating  to 
+copyright be addressed to the Head (Publication & Sales), BIS. 
+Review of Indian Standards 
+Amendments are issued to standards as the need arises on the basis of comments. Standards are also reviewed 
+periodically; a standard along with amendments is reaffirmed when such review indicates that no changes are 
+needed; if the review indicates t
+--- END CHUNK ---
+
+PAGE: 12
+hat changes are needed, it is taken up for revision. Users of Indian Standards 
+should ascertain that they are in possession of the latest amendments or edition by referring to the website- 
+www.bis.gov.in or www.standardsbis.in.
+This Indian Standard has been developed from Doc No.:PCD 13 (21638).
+Amendments Issued Since Publication 
+Amend No. Date of Issue Text Affected 
+BUREAU OF INDIAN STANDARDS 
+Headquarters: 
+Manak Bhavan, 9 Bahadur Shah Zafar Marg, New Delhi 110002 
+Telephones: 2323 0131, 2323 3375, 2323 9402 Website: www.bis.gov.in 
+Regional Offices: Telephones 
+Central : 601/A, Konnectus Tower -1, 6 th Floor, 
+DMRC Building, Bhavbhuti Marg, New 
+Delhi 110002 
+Eastern : 8 th Floor, Plot No 7/7 & 7/8, CP Block, Sector V, 
+Salt Lake, Kolkata, West Bengal 700091 
+Northern : Plot No. 4- A, Sector 27-B, Madhya Marg, 
+Chandigarh 160019 
+2323 7617 
+2367 0012 
+2320 9474 
+265 9930 
+     Southern : C.I.T. Campus, IV Cross Road, Taramani, Chennai 600113    2254 1442
+    2254 1216
+Western :
+--- END CHUNK ---
+
+PAGE: 12
+Plot No. E-9, Road No.-8, MIDC, Andheri 
+(East), Mumbai 400093 
+2821 8093 
+Branches : AHMEDABAD. BENGALURU. BHOPAL. BHUBANESHWAR. CHANDIGARH. CHENNAI. 
+COIMBATORE. DEHRADUN.  DELHI.   FARIDABAD.   GHAZIABAD.   GUWAHATI. 
+HIMACHAL PRADESH. HUBLI. HYDERABAD.   JAIPUR.  JAMMU & KASHMIR.   
+JAMSHEDPUR.  KOCHI. KOLKATA.   LUCKNOW. MADURAI. MUMBAI. NAGPUR. 
+NOIDA.  PANIPAT.  PATNA.   PUNE.  RAIPUR.  RAJKOT. SURAT.   VISAKHAPATNAM. 
+Published by BIS, New Delhi 
+
+
+
+
+Free Standard provided by BIS via BSB Edge Private Limited to MUTHU RAMAN S - 
+Tirunelveli(ramm57455@gmail.com) 111.93.109.86.
+--- END CHUNK ---
