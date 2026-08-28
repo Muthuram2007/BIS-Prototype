@@ -1,0 +1,12 @@
+{
+  "name": "bis-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "smuthuraman137@gmail.com",
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "dotenv": "^17.4.2",
+    "groq-sdk": "^1.6.0",
+    "zcatalyst-sdk-node": "latest"
+  }
+}

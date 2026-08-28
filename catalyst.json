@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "targets": [
+      "bis-backend"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}

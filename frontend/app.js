@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000";
+const API_URL = "/server/bis-backend/execute";
 (function () {
 
     const chatInner = document.getElementById("chatInner");
@@ -980,15 +980,7 @@ if (li.getAttribute("data-cat") === "Laboratories") {
 
 addTyping();
 
-fetch(`${API_URL}/api/questions`, {
-    method: "POST",
-    headers: {
-        "Content-Type": "application/json"
-    },
-    body: JSON.stringify({
-        question: text
-    })
-})
+fetch(`${API_URL}?question=${encodeURIComponent(text)}`)
 .then(function (response) {
     return response.json();
 })
@@ -1000,7 +992,8 @@ fetch(`${API_URL}/api/questions`, {
 
     html: data.answer
         .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
-        .replace(/\*/g, "")
+        .replace(/\n/g, "<br>")
+        .replace(/^\s*(\d+)\.\s+/gm, "<br>$1. ")
 
 };
 
