@@ -988,12 +988,17 @@ fetch(`${API_URL}?question=${encodeURIComponent(text)}`)
 
     removeTyping();
 
-   const match = {
+  const match = {
 
     html: data.answer
         .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+<<<<<<< HEAD
         .replace(/\n/g, "<br>")
         .replace(/^\s*(\d+)\.\s+/gm, "<br>$1. ")
+=======
+        .replace(/\*/g, "")
+        .replace(/\n/g, "<br>")
+>>>>>>> 3d6ea30 (Working BIS prototype with database AI answers and official source links)
 
 };
 
