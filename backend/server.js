@@ -1,25 +1,37 @@
 const express = require("express");
 const cors = require("cors");
-<<<<<<< HEAD
 const path = require("path");
-=======
->>>>>>> 9f4c253 (Complete BIS prototype final polish)
+const Database = require("better-sqlite3");
+
 require("dotenv").config();
+
 const Groq = require("groq-sdk");
 
 const groq = new Groq({
     apiKey: process.env.GROQ_API_KEY
 });
+
 const app = express();
 
 app.use(cors());
 app.use(express.json());
+
+
+// =========================================================
+// ROOT API
+// =========================================================
 
 app.get("/", (req, res) => {
     res.json({
         message: "BIS Backend API is running!"
     });
 });
+
+
+// =========================================================
+// STANDARDS
+// =========================================================
+
 app.get("/api/standards", (req, res) => {
     res.json([
         {
@@ -34,83 +46,140 @@ app.get("/api/standards", (req, res) => {
         }
     ]);
 });
+
+
+// =========================================================
+// CERTIFICATIONS
+// =========================================================
+
 app.get("/api/certifications", (req, res) => {
     res.json([
         {
             id: 1,
             name: "ISI Mark",
-            description: "Indicates that a product conforms to the relevant Indian Standard."
+            description:
+                "Indicates that a product conforms to the relevant Indian Standard."
         },
         {
             id: 2,
             name: "BIS Certification",
-            description: "Confirms that a product meets applicable BIS requirements."
+            description:
+                "Confirms that a product meets applicable BIS requirements."
         }
     ]);
 });
+
+
+// =========================================================
+// HALLMARKING
+// =========================================================
+
 app.get("/api/hallmarking", (req, res) => {
     res.json([
         {
             id: 1,
             name: "Gold Hallmark",
-            description: "Shows the purity of gold jewellery."
+            description:
+                "Shows the purity of gold jewellery."
         },
         {
             id: 2,
             name: "Silver Hallmark",
-            description: "Shows the purity of silver articles."
+            description:
+                "Shows the purity of silver articles."
         }
     ]);
 });
+
+
+// =========================================================
+// TESTING REQUIREMENTS
+// =========================================================
+
 app.get("/api/testing-requirements", (req, res) => {
     res.json([
         {
             id: 1,
             product: "Electrical Appliances",
-            requirement: "Safety and performance testing"
+            requirement:
+                "Safety and performance testing"
         },
         {
             id: 2,
             product: "Gold Jewellery",
-            requirement: "Purity and hallmark testing"
+            requirement:
+                "Purity and hallmark testing"
         }
     ]);
 });
+
+
+// =========================================================
+// LABORATORIES
+// =========================================================
+
 app.get("/api/laboratories", (req, res) => {
     res.json([
         {
             id: 1,
             name: "BIS Central Laboratory",
             location: "New Delhi",
-            services: "Product testing and certification"
+            services:
+                "Product testing and certification"
         },
         {
             id: 2,
-            name: "BIS Southern Regional Laboratory",
+            name:
+                "BIS Southern Regional Laboratory",
             location: "Chennai",
-            services: "Material and product testing"
+            services:
+                "Material and product testing"
         }
     ]);
 });
+
+
+// =========================================================
+// QUESTIONS API
+// =========================================================
+
 app.post("/api/questions", async (req, res) => {
+
+    let db;
+
     try {
+
         const { question } = req.body;
 
-        // Check if question is provided
+
+        // Check question
         if (!question || !question.trim()) {
+
             return res.status(400).json({
                 error: "Please enter a question."
             });
+
         }
+
 
         // Check Groq API key
         if (!process.env.GROQ_API_KEY) {
-            console.error("GROQ_API_KEY is missing.");
+
+            console.error(
+                "GROQ_API_KEY is missing."
+            );
 
             return res.status(500).json({
-                error: "AI service is not configured correctly. Please try again later."
+                error:
+                    "AI service is not configured correctly. Please try again later."
             });
+
         }
+
+
+        // =========================================================
+        // KEYWORD EXTRACTION
+        // =========================================================
 
         const keywords = question
             .toLowerCase()
@@ -118,90 +187,194 @@ app.post("/api/questions", async (req, res) => {
             .split(/\s+/)
             .filter(word => word.length > 2)
             .filter(word => ![
-                "what", "is", "the", "of", "in", "for", "and",
-                "to", "a", "an", "mentioned", "standard"
+                "what",
+                "is",
+                "the",
+                "of",
+                "in",
+                "for",
+                "and",
+                "to",
+                "a",
+                "an",
+                "mentioned",
+                "standard",
+                "how",
+                "get"
             ].includes(word));
 
-        console.log("Question:", question);
-        console.log("Keywords:", keywords);
 
-        // Open SQLite database
-        const Database = require("better-sqlite3");
-        let db;
+        console.log(
+            "Question:",
+            question
+        );
 
-        try {
-<<<<<<< HEAD
-            const dbPath = path.resolve(
-    __dirname,
-    "..",
-    "database",
-    "bis.db"
-);
+        console.log(
+            "Keywords:",
+            keywords
+        );
 
-console.log("Database path:", dbPath);
 
-db = new Database(dbPath);
-=======
-            db = new Database("../database/bis.db");
->>>>>>> 9f4c253 (Complete BIS prototype final polish)
+        // =========================================================
+        // DATABASE CONNECTION
+        // =========================================================
 
-            const searchTerms = [
-                ...keywords,
-                ...(question.toLowerCase().includes("maximum capacity")
-                    ? ["capacity", "nominal capacity", "litre", "liter"]
-                    : [])
-            ];
+        const dbPath = path.join(
+            __dirname,
+            "..",
+            "database",
+            "bis.db"
+        );
 
-            // Search BIS document chunks
-            const results = db.prepare(`
-                SELECT
-                    chunks.page_number,
-                    chunks.content,
-                    documents.standard_number,
-                    documents.title
-                FROM chunks
-                JOIN documents
-                ON chunks.document_id = documents.id
-                WHERE ${searchTerms.map(() =>
-                    "LOWER(chunks.content) LIKE ?"
-                ).join(" OR ")}
-                ORDER BY
-                (${searchTerms.map(() =>
-                    "CASE WHEN LOWER(chunks.content) LIKE ? THEN 1 ELSE 0 END"
-                ).join(" + ")}) DESC,
-                chunks.page_number ASC
-                LIMIT 10
-            `).all(
-                ...searchTerms.map(term => `%${term.toLowerCase()}%`),
-                ...searchTerms.map(term => `%${term.toLowerCase()}%`)
-            );
+        console.log(
+            "Database path:",
+            dbPath
+        );
 
-            console.log("Retrieved results:", results);
 
-            // Close database after successful query
+        // Open database ONLY ONCE
+        db = new Database(dbPath);
+
+
+        // =========================================================
+        // SEARCH TERMS
+        // =========================================================
+
+        const searchTerms = [
+            ...keywords,
+
+            ...(question
+                .toLowerCase()
+                .includes("maximum capacity")
+                ? [
+                    "capacity",
+                    "nominal capacity",
+                    "litre",
+                    "liter"
+                ]
+                : [])
+        ];
+
+
+        // If no useful keywords were found
+        if (searchTerms.length === 0) {
+
             db.close();
 
-            // If nothing was found
-            if (results.length === 0) {
-                return res.json({
-                    question: question,
-                    answer: "I couldn't find this information in the available BIS documents.",
-                    sources: []
-                });
-            }
+            return res.json({
+                question: question,
+                answer:
+                    "I couldn't find this information in the available BIS documents.",
+                sources: []
+            });
 
-            // Create document context
-            const context = results
-                .map((item) => `
+        }
+
+
+        // =========================================================
+        // SEARCH BIS DOCUMENT CHUNKS
+        // =========================================================
+
+        const results = db.prepare(`
+
+            SELECT
+                chunks.page_number,
+                chunks.content,
+                documents.standard_number,
+                documents.title
+
+            FROM chunks
+
+            JOIN documents
+            ON chunks.document_id = documents.id
+
+            WHERE ${searchTerms
+                .map(() =>
+                    "LOWER(chunks.content) LIKE ?"
+                )
+                .join(" OR ")}
+
+            ORDER BY
+                (${searchTerms
+                    .map(() =>
+                        "CASE WHEN LOWER(chunks.content) LIKE ? THEN 1 ELSE 0 END"
+                    )
+                    .join(" + ")}) DESC,
+
+                chunks.page_number ASC
+
+            LIMIT 10
+
+        `).all(
+
+            ...searchTerms.map(
+                term =>
+                    `%${term.toLowerCase()}%`
+            ),
+
+            ...searchTerms.map(
+                term =>
+                    `%${term.toLowerCase()}%`
+            )
+
+        );
+
+
+        console.log(
+            "Retrieved results:",
+            results
+        );
+
+
+        // Close database
+        db.close();
+
+        db = null;
+
+
+        // =========================================================
+        // NO RESULTS FOUND
+        // =========================================================
+
+        if (results.length === 0) {
+
+            return res.json({
+
+                question: question,
+
+                answer:
+                    "I couldn't find this information in the available BIS documents.",
+
+                sources: []
+
+            });
+
+        }
+
+
+        // =========================================================
+        // CREATE DOCUMENT CONTEXT
+        // =========================================================
+
+        const context = results
+            .map(item => `
+
 Standard: ${item.standard_number}
 Title: ${item.title}
 Page: ${item.page_number}
 
 ${item.content}
-`)
-                .join("\n\n");
 
-            const prompt = `
+            `)
+            .join("\n\n");
+
+
+        // =========================================================
+        // AI PROMPT
+        // =========================================================
+
+        const prompt = `
+
 You are a BIS information assistant.
 
 Answer the user's question using ONLY the BIS document context provided below.
@@ -212,7 +385,6 @@ IMPORTANT:
 - Do NOT use LaTeX formatting such as $, \\text{}, \\circ, or similar commands.
 - Use plain, readable text.
 - Preserve important values, units, standard numbers, clause numbers, and page information.
-<<<<<<< HEAD
 - Format the answer clearly.
 - When the answer contains steps, requirements, conditions, or multiple points, ALWAYS use numbered points in this exact format:
 1. First point
@@ -220,11 +392,8 @@ IMPORTANT:
 3. Third point
 - Put each numbered point on a new line.
 - Do not combine multiple steps into one paragraph.
-- For simple answers with only one fact, give a short direct answer instead.- Do not invent information that is not present in the provided context.
-=======
-- If listing requirements, use simple numbered points.
+- For simple answers with only one fact, give a short direct answer.
 - Do not invent information that is not present in the provided context.
->>>>>>> 9f4c253 (Complete BIS prototype final polish)
 
 If the answer is not available in the context, say exactly:
 "I couldn't find this information in the available BIS documents."
@@ -234,98 +403,174 @@ ${question}
 
 BIS Document Context:
 ${context}
-`;
 
-            let completion;
+        `;
 
-            // Call Groq API
-            try {
-                completion = await groq.chat.completions.create({
+
+        // =========================================================
+        // CALL GROQ AI
+        // =========================================================
+
+        let completion;
+
+        try {
+
+            completion =
+                await groq.chat.completions.create({
+
                     model: "openai/gpt-oss-20b",
+
                     messages: [
                         {
                             role: "user",
                             content: prompt
                         }
                     ]
+
                 });
-            } catch (groqError) {
-                console.error("Groq API Error:", groqError);
 
-                // Rate limit error
-                if (
-                    groqError.status === 429 ||
-                    groqError.code === 429
-                ) {
-                    return res.status(429).json({
-                        error: "The AI service is receiving too many requests. Please wait a moment and try again."
-                    });
-                }
+        } catch (groqError) {
 
-                // Authentication / API key error
-                if (
-                    groqError.status === 401 ||
-                    groqError.status === 403
-                ) {
-                    return res.status(500).json({
-                        error: "The AI service is temporarily unavailable. Please try again later."
-                    });
-                }
+            console.error(
+                "Groq API Error:",
+                groqError
+            );
 
-                // Other Groq errors
-                return res.status(503).json({
-                    error: "The AI service is currently unavailable. Please try again later."
-                });
-            }
 
-            // Check AI response
+            // Rate limit
             if (
-                !completion ||
-                !completion.choices ||
-                completion.choices.length === 0
+                groqError.status === 429 ||
+                groqError.code === 429
             ) {
-                return res.status(503).json({
-                    error: "The AI service did not return a response. Please try again."
+
+                return res.status(429).json({
+
+                    error:
+                        "The AI service is receiving too many requests. Please wait a moment and try again."
+
                 });
+
             }
 
-            const answer = completion.choices[0].message.content;
 
-            // Send successful response
-            return res.json({
-                question: question,
-                answer: answer,
-                sources: results
-            });
+            // Authentication error
+            if (
+                groqError.status === 401 ||
+                groqError.status === 403
+            ) {
 
-        } catch (databaseError) {
-            console.error("Database Error:", databaseError);
+                return res.status(500).json({
 
-            // Close database if still open
-            if (db) {
-                try {
-                    db.close();
-                } catch (closeError) {
-                    console.error("Database close error:", closeError);
-                }
+                    error:
+                        "The AI service is temporarily unavailable. Please try again later."
+
+                });
+
             }
 
-            return res.status(500).json({
-                error: "Unable to retrieve information from the BIS document database."
+
+            // Other API errors
+            return res.status(503).json({
+
+                error:
+                    "The AI service is currently unavailable. Please try again later."
+
             });
+
         }
 
+
+        // =========================================================
+        // CHECK AI RESPONSE
+        // =========================================================
+
+        if (
+            !completion ||
+            !completion.choices ||
+            completion.choices.length === 0
+        ) {
+
+            return res.status(503).json({
+
+                error:
+                    "The AI service did not return a response. Please try again."
+
+            });
+
+        }
+
+
+        const answer =
+            completion
+                .choices[0]
+                .message
+                .content;
+
+
+        // =========================================================
+        // RETURN SUCCESSFUL RESPONSE
+        // =========================================================
+
+        return res.json({
+
+            question: question,
+
+            answer: answer,
+
+            sources: results
+
+        });
+
+
     } catch (error) {
-        // Final protection against unexpected errors
-        console.error("Unexpected Backend Error:", error);
+
+        console.error(
+            "Backend Error:",
+            error
+        );
+
+
+        // Close database if still open
+        if (db) {
+
+            try {
+
+                db.close();
+
+            } catch (closeError) {
+
+                console.error(
+                    "Database close error:",
+                    closeError
+                );
+
+            }
+
+        }
+
 
         return res.status(500).json({
-            error: "Something went wrong on the server. Please try again later."
+
+            error:
+                "Unable to retrieve information from the BIS document database."
+
         });
+
     }
+
 });
+
+
+// =========================================================
+// START SERVER
+// =========================================================
+
 const PORT = 5000;
 
 app.listen(PORT, () => {
-    console.log(`BIS Backend running on http://localhost:${PORT}`);
+
+    console.log(
+        `BIS Backend running on http://localhost:${PORT}`
+    );
+
 });
